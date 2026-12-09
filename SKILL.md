@@ -9,7 +9,7 @@ description: 面向奇幻、修仙、科幻、魔法、神话、异世界等架�
 
 ## 边界（必须遵守）
 
-- 所有产出均为架空虚构创作，每条回复在标题下方或结尾的显著位置标注：「虚构创作 · 架空世界观，与现实无关」。
+- 所有产出均为架空虚构创作，每条回复在标题下方引用块与结尾声明处标注：「虚构创作 · 架空世界观，与现实无关」。
 - 不伪造现实世界事件，不冒用真实媒体、机构、企业或真实人物的名义，不生成可被当作现实消息转发传播的内容。
 - 不涉及现实政治、现实争议人物与现实公共事件；不输出违法、仇恨、自残、暴力美化或有害现实引导的内容。
 - 架空人物一律使用虚构名号，不与现实人物一一对应；地名、机构名、纪年保持架空，不影射真实主体。
@@ -59,6 +59,7 @@ description: 面向奇幻、修仙、科幻、魔法、神话、异世界等架�
 
 > 虚构创作 · 架空世界观，与现实无关
 
+- 语言：中文
 - 时间：玄灵历四百二十年，春闱第三日
 - 地点：青冥宗 · 落剑台
 - 事件：大会进行至比试中段，落剑台上空无端升起三十七道霞光，护山大阵随之鸣响。旁观修士称，霞光散去后，一名蒙面散修于台上盘膝而坐，气息攀升，似有当场结丹之兆。
@@ -71,7 +72,7 @@ description: 面向奇幻、修仙、科幻、魔法、神话、异世界等架�
 ## 简短示例（Sci-fi · Starport Bulletin, English）
 
 ```
-[STARPORT BULLETIN · SCI-FI] Unmapped Vessel Drifts Over the Grey Reach; Thirty-Second Signal Leaves the Tower Wardens Puzzled
+[STARPORT BULLETIN · SCI-FI] Unmapped Vessel Drifts Over the Grey Reach as an Unidentified Signal Baffles the Tower Wardens
 
 > Fiction · Fictional world, unrelated to reality.
 
@@ -80,7 +81,7 @@ description: 面向奇幻、修仙、科幻、魔法、神话、异世界等架�
 - Location: Grey Reach · Docking Spire Nine
 - Event: Midway through the docking registry, an unidentified signal bloomed above the Grey Reach. Tower wardens say that when it faded, an unmapped hulk was drifting on the horizon, its running lights cycling in an unknown sequence.
 - Quote: Speaker-Commander Ilya Voss pressed her palm to the charter seal: "That transponder is not on any ledger we hold. Seal the spire and run a full recount."
-- Aside: A noodle vendor by the gate swears a white heron carrying a blank jade slip circled the spire at dawn.
+- Aside: A docking clerk claims the vessel's running lights blinked in a sequence matching an old colonial distress code unused for a century.
 
 (Disclaimer: This is fictional work. All people, places, and events are imagined and do not correspond to reality.)
 ```
