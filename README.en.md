@@ -6,7 +6,7 @@ An AI Agent Skill that writes wildly imaginative, stylized, clearly-labelled fic
 
 > Everything this project produces is fiction set in invented worlds. It does not impersonate real news and has no connection to real people, organizations or events.
 
-Current version: v0.4.0
+Current version: v0.5.0
 
 ## Features
 
@@ -57,6 +57,7 @@ News answers "what happened"; a video prompt answers "what the camera sees". The
 
 ## Content boundaries
 
+- **Requests about real people or real events are refused outright**: for news, video prompts and video generation alike, the skill replies only "该技能暂不支持" — no rewrite, no partial output, no follow-up questions.
 - Every output is labelled "Fiction · fictional world, unrelated to reality".
 - No fabricated real-world events, no use of real media, organizations or real people's names.
 - No real politics, real controversial figures or real public events; no illegal, hateful or harmful real-world guidance.
