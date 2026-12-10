@@ -6,7 +6,7 @@ An AI Agent Skill that writes wildly imaginative, stylized, clearly-labelled fic
 
 > Everything this project produces is fiction set in invented worlds. It does not impersonate real news and has no connection to real people, organizations or events.
 
-Current version: v0.3.0
+Current version: v0.4.0
 
 ## Features
 
@@ -16,6 +16,7 @@ Current version: v0.3.0
 - Built-in news template and a mandatory fiction disclaimer.
 - **News-to-video**: rewrites a story into prompts for 1–3 shots, covering shot size, camera position, camera movement, lighting, color palette, negative prompts and model-specific formatting; generates the clip directly when the runtime has a video tool.
 - Bundled references: genre material (`genres.md`) and a video-prompt handbook (`video-prompt.md`).
+- **Agent-agnostic**: plain Markdown following only the `SKILL.md` plus `references/` convention — no vendor-specific fields, no proprietary tools, no scripts.
 
 ## Repository layout
 
@@ -25,9 +26,6 @@ fantasy-wire/
 ├── README.md                    # Project description (Chinese)
 ├── README.en.md                 # Project description (English, this file)
 ├── LICENSE                      # MIT license
-├── agents/
-│   ├── doubao.yaml              # Display name and trigger description for the Doubao skill panel
-│   └── openai.yaml              # Display name config read by compatible clients
 └── references/
     ├── genres.md                # Genre material and usage principles
     └── video-prompt.md          # Video prompt handbook: camera language, light and color, model fit, shot list, negative words
@@ -35,9 +33,10 @@ fantasy-wire/
 
 ## Install and use
 
-1. Copy the whole `fantasy-wire` folder into your agent environment's skills directory (for example `workspace/.user_skills/`).
-2. Make sure `SKILL.md` sits at the root of that folder.
-3. Trigger it in plain language, for example:
+1. Copy the whole `fantasy-wire` folder into the skills directory of any agent environment (paths differ per client — commonly `~/.claude/skills/`, `workspace/.user_skills/`, or a project-level `.skills/`).
+2. Make sure `SKILL.md` sits at the root of that folder, with `references/` alongside it.
+3. No extra configuration: the skill is triggered by `name` and `description` only and needs no proprietary fields, scripts or network services. If your client wants a display name, add it following that client's own convention — the skill runs either way.
+4. Trigger it in plain language, for example:
    - "Give me a front-page flash from the cultivation world."
    - "Write a starport oddity in the style of a sci-fi communiqué."
    - "Play the news agency of a magic kingdom and file a street rumor."
