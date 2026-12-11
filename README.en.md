@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, wuxia, sci-fi, steampunk, wasteland, magic, myth and isekai — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
+An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, wuxia, sci-fi, steampunk, wasteland, magic, myth, isekai and weird tales — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
 
 Everything it produces is marked as fiction and has no connection to reality.
 
@@ -25,13 +25,17 @@ fantasy-wire/
 ├── README.en.md              # English description (this file)
 ├── CHANGELOG.md              # Version history
 ├── LICENSE                   # MIT
+├── .gitattributes            # Normalize line endings to LF
+├── .github/                  # CI checks (not part of the skill payload)
+│   ├── workflows/validate.yml
+│   └── scripts/validate.py
 └── references/
     ├── examples.md           # Five examples: Chinese, English and Japanese news, a video prompt, a front page
-    ├── genres.md             # Scenes, nouns and tropes for eight genres
+    ├── genres.md             # Scenes, nouns and tropes for nine genres
     └── video-prompt.md       # Video prompt handbook
 ```
 
-`.github/` holds the CI check script; it is not part of the skill payload.
+Copying the skill elsewhere only needs `SKILL.md`, `references/` and `LICENSE`. README, CHANGELOG, `.github/` and `.gitattributes` are for maintaining the repository.
 
 ## Install
 

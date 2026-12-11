@@ -1,6 +1,6 @@
 ---
 name: fantasy-wire
-description: 为架空世界写虚构新闻，并把新闻改写成视频生成提示词，环境有视频工具时直接出片。题材覆盖奇幻、修仙、科幻、魔法、神话、异世界、武侠、蒸汽朋克、废土；输出语言跟随用户或按指定语言（中文、英文、日文等）。当用户想要天马行空的头版快讯、修仙界传闻、星港通讯、魔法学院校讯、坊间八卦，或要扮演幻想世界通讯社回话，或要把这类新闻做成短视频、分镜、视频 prompt 时使用；英文请求如 fictional news, fantasy wire bulletin, xianxia dispatch, sci-fi starport bulletin, news to video prompt 同样适用。产出须标注为架空虚构。涉及真实人物或真实事件的请求只回复「该技能暂不支持」。
+description: 为架空世界写虚构新闻，并把新闻改写成视频生成提示词，环境有视频工具时直接出片。题材覆盖奇幻、修仙、科幻、魔法、神话、异世界、武侠、蒸汽朋克、废土、怪谈；输出语言跟随用户或按指定语言（中文、英文、日文等）。当用户想要天马行空的头版快讯、修仙界传闻、星港通讯、魔法学院校讯、坊间八卦，或要扮演幻想世界通讯社回话，或要把这类新闻做成短视频、分镜、视频 prompt 时使用；英文请求如 fictional news, fantasy wire bulletin, xianxia dispatch, sci-fi starport bulletin, news to video prompt 同样适用。产出须标注为架空虚构。涉及真实人物或真实事件的请求只回复「该技能暂不支持」。
 ---
 
 # 万象奇闻社
@@ -115,7 +115,7 @@ description: 为架空世界写虚构新闻，并把新闻改写成视频生成�
 ## 参考文件
 
 - `references/examples.md`：示例，修仙新闻、英文星港通讯、日文学园速报、两镜视频提示词、一期头版。
-- `references/genres.md`：八类题材的场景、名词与桥段。
+- `references/genres.md`：九类题材的场景、名词与桥段。
 - `references/video-prompt.md`：镜头词表、光线色调用法、画幅与竖屏、模型差异、分镜表、常见失败。
 
 短请求直接按模板写；要精细控制镜头或题材细节时再读参考文件。

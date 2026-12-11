@@ -2,11 +2,11 @@
 
 [中文](README.md) | [English](README.en.md)
 
-一个 AI Agent Skill：给奇幻、修仙、武侠、科幻、蒸汽朋克、废土、魔法、神话、异世界这类架空世界写新闻，再把新闻改成视频生成提示词，环境有视频工具时直接出片。
+一个 AI Agent Skill：给奇幻、修仙、武侠、科幻、蒸汽朋克、废土、魔法、神话、异世界、怪谈这类架空世界写新闻，再把新闻改成视频生成提示词，环境有视频工具时直接出片。
 
 每条产出都标注为架空虚构，与现实无关。
 
-当前版本：v0.7.0（变更记录见 [CHANGELOG.md](CHANGELOG.md)）
+当前版本：v0.7.1（变更记录见 [CHANGELOG.md](CHANGELOG.md)）
 
 ## 能做什么
 
@@ -25,13 +25,17 @@ fantasy-wire/
 ├── README.en.md              # 英文说明
 ├── CHANGELOG.md              # 版本记录
 ├── LICENSE                   # MIT
+├── .gitattributes            # 统一换行符为 LF
+├── .github/                  # CI 校验（不属于技能内容）
+│   ├── workflows/validate.yml
+│   └── scripts/validate.py
 └── references/
     ├── examples.md           # 五条示例：中英日新闻、视频提示词、一期头版
-    ├── genres.md             # 八类题材的场景、名词、桥段
+    ├── genres.md             # 九类题材的场景、名词、桥段
     └── video-prompt.md       # 视频提示词手册
 ```
 
-`.github/` 里是 CI 校验脚本，不属于技能内容，拷贝技能时可以不带。
+拷贝给别人用时只需 `SKILL.md`、`references/`、`LICENSE`；README、CHANGELOG、`.github/`、`.gitattributes` 是仓库维护用的。
 
 ## 安装
 
