@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, sci-fi, magic, myth and isekai — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
+An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, wuxia, sci-fi, steampunk, wasteland, magic, myth and isekai — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
 
 Everything it produces is marked as fiction and has no connection to reality.
 
@@ -11,8 +11,9 @@ Version history: see [CHANGELOG.md](CHANGELOG.md). The current version is stated
 ## What it does
 
 - **News**: four columns (front-page flash, in-depth oddity, column dispatch, street rumor) and four tones (chronicle, tabloid, mystical reportage, interstellar communiqué).
+- **Full front page**: headline, second lead, one-liners and a sidebar sharing one calendar and one set of factions.
 - **Languages**: follows the language of the request, or takes an explicit one — Chinese, English, Japanese, and others on a best-effort basis.
-- **Video**: splits a story into 1–3 shots and writes prompts with shot size, camera position, camera movement, lighting, color and negative prompts, then reshapes them for the target model.
+- **Video**: splits a story into 1–3 shots and writes prompts with shot size, camera position, camera movement, lighting, color and negative prompts, then reshapes them for the target model. Landscape 16:9 and vertical 9:16 each have their own guidance.
 - **Portable**: just `SKILL.md` plus `references/`. No client-specific fields, no proprietary tools.
 
 ## Layout
@@ -25,8 +26,8 @@ fantasy-wire/
 ├── CHANGELOG.md              # Version history
 ├── LICENSE                   # MIT
 └── references/
-    ├── examples.md           # Three full examples
-    ├── genres.md             # Scenes, nouns and tropes for five genres
+    ├── examples.md           # Five examples: Chinese, English and Japanese news, a video prompt, a front page
+    ├── genres.md             # Scenes, nouns and tropes for eight genres
     └── video-prompt.md       # Video prompt handbook
 ```
 
@@ -45,7 +46,9 @@ fantasy-wire/
 - Play the registrar's office of a magic academy and file a disciplinary notice.
 - 来一条修仙界的头版快讯
 - 魔法世界のニュースを日本語で一本お願いします
+- 出一期修仙头版，头条加两条快讯
 - Turn this cultivation story into a two-shot video prompt, 16:9.
+- Same story, but vertical 9:16 for shorts.
 
 ## Boundaries
 
