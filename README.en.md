@@ -11,9 +11,10 @@ Version history: see [CHANGELOG.md](CHANGELOG.md). The current version is stated
 ## What it does
 
 - **News**: four columns (front-page flash, in-depth oddity, column dispatch, street rumor) and four tones (chronicle, tabloid, mystical reportage, interstellar communiqué).
-- **Full front page**: headline, second lead, one-liners and a sidebar sharing one calendar and one set of factions.
+- **Front-page edition**: headline, second lead, one-liners and a sidebar sharing one calendar and one set of factions.
+- **Continuity**: "another one" keeps the same world and changes the event; "a different world" resets the setting; a polish request leaves existing names alone.
 - **Languages**: follows the language of the request, or takes an explicit one — Chinese, English, Japanese, and others on a best-effort basis.
-- **Video**: splits a story into 1–3 shots and writes prompts with shot size, camera position, camera movement, lighting, color and negative prompts, then reshapes them for the target model. Landscape 16:9 and vertical 9:16 each have their own guidance.
+- **Video**: splits a story into 1–3 shots and writes prompts with shot size, camera position, camera movement, lighting, color and negative prompts, then reshapes them for the target model. Landscape 16:9 and vertical 9:16 each have their own guidance; a still frame uses the first-frame recipe.
 - **Portable**: just `SKILL.md` plus `references/`. No client-specific fields, no proprietary tools.
 
 ## Layout
