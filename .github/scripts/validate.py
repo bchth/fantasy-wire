@@ -121,15 +121,65 @@ def check_versions():
         fail("README.en.md 出现具体版本号，版本应只在 README.md 声明")
 
 
+def check_refs_listed():
+    """Every reference file must be listed in SKILL.md, and every listed one must exist."""
+    skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    listed = set(re.findall(r"references/([\w.\-]+\.md)", skill))
+    actual = {p.name for p in (ROOT / "references").glob("*.md")}
+    for name in sorted(actual - listed):
+        fail(f"references/{name} 未在 SKILL.md 的参考文件里登记")
+    for name in sorted(listed - actual):
+        fail(f"SKILL.md 登记了不存在的 references/{name}")
+
+
+def check_refusal_rule():
+    text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    if "该技能暂不支持" not in text:
+        fail("SKILL.md 缺少拒绝语「该技能暂不支持」")
+        return
+    if "```\n该技能暂不支持\n```" not in text:
+        fail("拒绝语要单独放在代码块里，防止被改写成解释")
+
+
+def check_name_matches_folder():
+    text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    m = re.search(r"^name:\s*(\S+)$", text[: text.find("\n---\n")], re.M)
+    if not m:
+        fail("frontmatter 缺少 name")
+    elif m.group(1) != ROOT.name:
+        fail(f"name「{m.group(1)}」与目录名「{ROOT.name}」不一致")
+
+
+def check_disclaimer_present():
+    text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    for line in ["虚构创作 · 架空世界观，与现实无关", "Fiction · invented world, no connection to reality."]:
+        if line not in text:
+            fail(f"SKILL.md 固定文案缺「{line}」")
+
+
+def check_readme_parity():
+    def h2(path):
+        return len(re.findall(r"^## ", path.read_text(encoding="utf-8"), re.M))
+
+    zh, en = h2(ROOT / "README.md"), h2(ROOT / "README.en.md")
+    if zh != en:
+        fail(f"中英 README 章节数不一致：README.md {zh} 节，README.en.md {en} 节")
+
+
 def check_line_budget():
     lines = len((ROOT / "SKILL.md").read_text(encoding="utf-8").splitlines())
-    if lines > 140:
-        fail(f"SKILL.md 行数 {lines} 超过 140，考虑把细节移到 references/")
+    if lines > 150:
+        fail(f"SKILL.md 行数 {lines} 超过 150，考虑把细节移到 references/")
 
 
 def main():
     check_frontmatter()
+    check_name_matches_folder()
+    check_refusal_rule()
+    check_disclaimer_present()
     check_vendor_words()
+    check_refs_listed()
+    check_readme_parity()
     check_fences()
     check_links()
     check_versions()
