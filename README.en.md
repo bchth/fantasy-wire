@@ -2,9 +2,9 @@
 
 [中文](README.md) | [English](README.en.md)
 
-An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, wuxia, sci-fi, steampunk, wasteland, magic, myth, isekai and weird tales — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
+An AI Agent Skill that writes news for invented worlds — fantasy, xianxia, wuxia, sci-fi, cyberpunk, steampunk, wasteland, alternate history, magic, myth, isekai and weird tales — and turns that news into video-generation prompts, or drives a video tool directly when the environment has one.
 
-Everything it produces is marked as fiction and has no connection to reality.
+Everything it produces is marked as fiction and has no connection to reality. It answers in the language it was asked in.
 
 Version history: see [CHANGELOG.md](CHANGELOG.md). The current version is stated in [README.md](README.md).
 
@@ -32,7 +32,7 @@ fantasy-wire/
 │   └── scripts/validate.py
 └── references/
     ├── examples.md           # Five examples: Chinese, English and Japanese news, a video prompt, a front page
-    ├── genres.md             # Scenes, nouns and tropes for nine genres
+    ├── genres.md             # Scenes, nouns and tropes for eleven genres
     └── video-prompt.md       # Video prompt handbook
 ```
 
@@ -57,7 +57,7 @@ Copying the skill elsewhere only needs `SKILL.md`, `references/` and `LICENSE`. 
 
 ## Boundaries
 
-- Requests about real people or real events get one line only: "该技能暂不支持" — no rewrite, no follow-up.
+- Requests about real people or real events get one line in the language of the request — "该技能暂不支持" in Chinese, `This skill doesn't support that.` in English, 「このスキルでは対応していません。」 in Japanese, an equivalent single line elsewhere — with no rewrite and no follow-up.
 - Output is labelled as fiction; no real media, organizations or companies are impersonated.
 - No real politics or real-world disputes.
 - Real mythologies, dynasties and places may serve as background texture, but real subjects never act or speak in the text.

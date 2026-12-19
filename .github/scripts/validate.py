@@ -134,11 +134,11 @@ def check_refs_listed():
 
 def check_refusal_rule():
     text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-    if "该技能暂不支持" not in text:
-        fail("SKILL.md 缺少拒绝语「该技能暂不支持」")
-        return
-    if "```\n该技能暂不支持\n```" not in text:
-        fail("拒绝语要单独放在代码块里，防止被改写成解释")
+    for line in ["| 中文 | 该技能暂不支持 |", "This skill doesn't support that."]:
+        if line not in text:
+            fail(f"SKILL.md 缺少拒绝语「{line}」")
+    if "```\n该技能暂不支持" in text:
+        fail("拒绝语已改为按语言成表，不要再放回代码块")
 
 
 def check_name_matches_folder():
