@@ -14,7 +14,7 @@ Version history: see [CHANGELOG.md](CHANGELOG.md). The current version is stated
 - **Front-page edition**: headline, second lead, one-liners and a sidebar sharing one calendar and one set of factions.
 - **Continuity**: "another one" keeps the same world and changes the event; "a different world" resets the setting; a polish request leaves existing names alone.
 - **Languages**: follows the language of the request, or takes an explicit one — Chinese, English, Japanese, and others on a best-effort basis.
-- **Video**: splits a story into 1–3 shots and writes prompts with shot size, camera position, camera movement, lighting, color and negative prompts, then reshapes them for the target model. Landscape 16:9 and vertical 9:16 each have their own guidance; a still frame uses the first-frame recipe.
+- **Video**: defaults to two shots (one or three on request), each delivered in the same field set with a negative prompt and reshaped for the target model. Landscape 16:9 and vertical 9:16 each have their own guidance; a still frame uses the first-frame recipe.
 - **Portable**: just `SKILL.md` plus `references/`. No client-specific fields, no proprietary tools.
 
 ## Layout
@@ -47,6 +47,8 @@ Copying the skill elsewhere only needs `SKILL.md`, `references/` and `LICENSE`. 
 ## Try it
 
 - Give me a front-page flash from a cultivation sect.
+- Write an alternate-history gazette item about an omen.
+- Put out a cyberpunk corporate-city front page.
 - Write a starport oddity in the tone of a colonial communiqué.
 - Play the registrar's office of a magic academy and file a disciplinary notice.
 - 来一条修仙界的头版快讯

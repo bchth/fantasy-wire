@@ -1,8 +1,8 @@
 # 示例
 
-五条示例：完整中文新闻、英文与日文骨架、视频提示词、一期头版；字段顺序同 `SKILL.md` 模板。
+五条示例：中文单篇、英文与日文短讯、视频提示词第 1 镜、一期头版；字段与固定文案同 `SKILL.md`。
 
-## 一、修仙 · 头版快讯（完整）
+## 一、修仙 · 头版快讯（中文）
 
 ```
 【头版快讯 · 修仙】青冥宗御剑大会升起第三十七道霞光，一名散修当场结丹
@@ -16,27 +16,25 @@
 - 事件：大会比试到中段，落剑台上空升起三十七道霞光，护山大阵随之鸣响。霞光散去后，一名蒙面散修盘坐台心，气息一路攀升，看台边三名执事同时按住剑柄。
 - 引语：执法长老断岳真人拂须道：「霞光不是我宗法阵所出，封山，彻查。」
 - 花絮：台下一个卖灵果的老叟说，今早见过一只白鹤衔着无字玉简飞过峰顶。
-
-（声明：以上为架空虚构创作，人物、地点、事件均为想象设定，不对应现实。）
 ```
 
-## 二、科幻 · 星港通讯（英文，骨架）
-
-字段与上例一致，句长压短，专名用英文习惯音译。
+## 二、科幻 · 星港通讯（英文）
 
 ```
-[STARPORT BULLETIN · SCI-FI] Unmapped Vessel Drifts Over the Grey Reach After a Signal No Ledger Recognizes
+[STARPORT BULLETIN · SCI-FI] Unmapped Vessel Drifts Over Grey Reach
 
 > Fiction · invented world, no connection to reality.
 
 - Language: English
 - Time: Colonial Era 412, third cycle of the spring muster
 - Location: Grey Reach · Docking Spire Nine
-- Event: A signal bloomed above the Grey Reach and faded. An unmapped hulk was left drifting, its running lights cycling in a sequence the tower could not read.
-- Quote: Speaker-Commander Ilya Voss: "That transponder is on no ledger we hold. Seal the spire and run a full recount."
+- Organization: Tower Warden Registry
+- Event: A signal bloomed above Grey Reach and faded, leaving an unmapped hulk drifting with its lights cycling an unread sequence.
+- Quote: Speaker-Commander Ilya Voss: "That transponder is on no ledger we hold. Seal the spire."
+- Aside: A clerk says the lights match a distress code retired a century ago.
 ```
 
-## 三、魔法 · 学园速报（日文，骨架）
+## 三、魔法 · 学园速报（日文）
 
 ```
 【学園速報 · 魔法】月光塔の転移陣が式の途中で書き換わる
@@ -46,13 +44,15 @@
 - 言語：日本語
 - 時間：星暦百二十七年、入学式の当日
 - 場所：月影魔法学院 · 月光塔
-- 出来事：入学式の最中、転移陣が書き換わり、新入生三十人は地下の貯蔵庫に到着した。管理室は陣の記録を封鎖した。
+- 機関 / 勢力：学院転移管理室
+- 出来事：式の最中に転移陣が書き換わり、新入生三十人は地下の貯蔵庫に到着した。管理室は陣の記録を封鎖した。
 - 引用：転移管理室長レオナ・フィド「学生にこの書き換えはできない。外から手が入っている。」
+- 余聞：貯蔵庫の猫が、人数より一匹多い足音を数えていたという。
 ```
 
-## 四、视频提示词（由第一条改写，一镜）
+## 四、视频提示词（由第一条改写，镜头 1/2）
 
-第二镜沿用同一个外貌锚点与场景锚点，只换景别与动作。
+默认两镜。下面给第 1 镜完整块；第 2 镜**复制同一整块**，只换标题序号、小标题、景别机位、动作与衔接，外貌与场景锚点句原样保留。
 
 ```
 【视频提示词 · 镜头 1/2】霞光贯落剑台
@@ -60,10 +60,10 @@
 > 架空虚构画面，与现实无关
 
 - 目标模型：默认中文模型
-- 画幅：16:9　时长：6s
-- 提示词：高空俯拍，云雾中的悬崖石台，数百名白衣修士围成三圈而立；一位蒙面散修盘坐台心，气浪掀起地砖碎屑；三十七道金色霞光自云层垂直贯下，青色符纹沿石台逐圈亮起；逆光，青灰山雾配金橙光束，电影感，东方仙侠，粒子尘埃可见，镜头缓慢下降推进
-- 负面提示：文字, 水印, logo, 真人面孔, 畸形手指, 多余肢体, 现代建筑, 汽车, 低清, 噪点
-- 衔接：本镜以霞光落地结束
+- 画幅：16:9　时长：8s
+- 提示词：高空俯拍，云雾中的悬崖石台，数百名白衣修士围成三圈而立；一位蒙面散修盘坐台心，气浪掀起地砖碎屑；三十七道金色霞光自云层垂直贯下，青色符纹沿石台逐圈亮起；逆光，青灰山雾配金橙光束，电影感，东方仙侠，镜头缓慢下降推进，8 秒，16:9
+- 负面提示：文字, 字幕, 水印, logo, 畸形手指, 多余肢体, 低清, 噪点, 真人面孔, 现代建筑, 汽车
+- 衔接：本镜停在霞光落地、青光最亮的一刻
 ```
 
 ## 五、一期头版（共用同一世界观）

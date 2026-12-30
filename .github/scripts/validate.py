@@ -157,6 +157,15 @@ def check_disclaimer_present():
             fail(f"SKILL.md 固定文案缺「{line}」")
 
 
+def check_examples_consistency():
+    text = (ROOT / "references" / "examples.md").read_text(encoding="utf-8")
+    for field in ["- Organization:", "- Aside:", "- 機関 / 勢力：", "- 余聞："]:
+        if field not in text:
+            fail(f"examples.md 英日示例缺字段「{field}」")
+    if "（声明：" in text:
+        fail("examples.md 出现自由发挥的「（声明：…）」，声明统一用固定文案一行")
+
+
 def check_readme_parity():
     def h2(path):
         return len(re.findall(r"^## ", path.read_text(encoding="utf-8"), re.M))
@@ -180,6 +189,7 @@ def main():
     check_vendor_words()
     check_refs_listed()
     check_readme_parity()
+    check_examples_consistency()
     check_fences()
     check_links()
     check_versions()
